@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="alex thomas, full stack dev, resume, github, portfolio">
-    <meta name="description" content="BoxBot Hackathon Project description" />
+    <meta name="description" content="The Arduino software behind BoxBot, a Bluetooth-controlled car that won Best Hardware Hack at Cutie Hack IV." />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/src/html.css" >
     <link rel="stylesheet" href="/src/components/header/header.css" >
@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="/assets/favicon.png" type="image/x-png">
-    <title>Alex Thomas | Portfolio </title>
+    <title>BoxBot | Alex Thomas</title>
 </head>
 <body oncontextmenu="return false">
 
@@ -25,66 +25,38 @@
 <div id="header"></div>
 <!-- header ends -->
 
-<!-- Project Box Bot Hackathon section start -->
-<section class="project">
-    <div class="dummy-padding">
-        <p><br /></p>
-    </div>
-    <div class="heading">
-        <h1>
-            Box Bot: UCR Hackathon Submission
-        </h1>
-        <h3>
-            November 2017
-        </h3>
-    </div>
-    <div class="content">
-        <h2>
-            Bluetooth Remote Controlled Car
-        </h2>
-        <div class="image-container">
-            <img class="image" src="/assets/projects/box_bot_hackathon/box_bot.jpg" />
+<main>
+    <section class="project project-summary" aria-labelledby="project-title">
+        <nav class="page-parent-nav" aria-label="Parent page">
+            <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+        </nav>
+        <div class="heading">
+            <h1 id="project-title">BoxBot</h1>
+            <p>University hackathon · November 2017</p>
         </div>
-        <h2>
-            <a href="https://devpost.com/software/box-bot" class="link">
-                Project Link
-            </a>
-        </h2>
-        <p><br/></p>
-        <p>My team consisted of:</p>
-        <ul>
-            <li>Melissa Do</li>
-            <li>Emma Rivera</li>
-            <li>Cindy Quach</li>
-        </ul>
-        <p><br/></p>
-        <p>
-            We used the Arduino IDE to build a motorized car that was controlled by personal Android application.
-        </p>
-        <p>
-            From this project we learned:
-        </p>
-        <ul>
-            <li>Arduino IDE Programming</li>
-            <li>Circuit Building</li>
-            <li>Digital vs Analog Signal Analysis</li>
-            <li>Wire Soldering</li>
-        </ul>
-        <div class="image-container">
-            <img class="image" src="/assets/projects/box_bot_hackathon/award_hackathon.jpg" />
+        <div class="content">
+            <p>At my first hackathon, our team built a remote-controlled car from an Arduino kit. It was my first hardware project, and I took on the software that let someone drive the car from an Android phone.</p>
+
+            <div class="image-container">
+                <img class="image" src="/assets/projects/box_bot_hackathon/box_bot.jpg" alt="BoxBot with its Arduino, motors, and wiring mounted in a cardboard chassis" width="3631" height="2445" loading="lazy">
+            </div>
+
+            <h2>Turning phone commands into movement</h2>
+            <p>I wrote the Arduino code that read commands sent over Bluetooth. It mapped each command to a motor action so the driver could move forward, reverse, turn, or stop from the phone.</p>
+
+            <div class="image-container">
+                <img class="gif" src="/assets/projects/box_bot_hackathon/box_bot_movement.gif" alt="BoxBot driving in the hackathon demo" width="406" height="362" loading="lazy">
+            </div>
+
+            <h2>Best Hardware Hack</h2>
+            <p>Our team won <strong>Best Hardware Hack</strong> at Cutie Hack IV at UC Riverside. I built BoxBot with Melissa D., Emma R., and Cindy Q.</p>
+
+            <div class="image-container">
+                <img class="image" src="/assets/projects/box_bot_hackathon/award_hackathon.jpg" alt="The BoxBot team in front of the Best Hardware Hack award announcement" width="1024" height="576" loading="lazy">
+            </div>
         </div>
-        <p>
-            Other than Melissa, the rest of the team had never been to a Hackathon before nor had prior experience with working with hardware. So we approached this opportunity with the goal of learning how to step out of our comfort zones and into the engineering world. Considering our experience with hardware, we achieved something great by being awarded the Best Hardware Hack!
-        </p>
-        <p>
-            <br />
-        </p>
-        <div class="image-container">
-            <img class="gif" src="/assets/projects/box_bot_hackathon/box_bot_movement.gif" />
-        </div>
-    </div>
-</section>
-<!-- Project Box Bot Hackathon  end -->
+    </section>
+</main>
 
 <!-- footer section starts -->
 <div id="footer"></div>

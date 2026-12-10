@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="alex thomas, full stack dev, resume, github, portfolio">
-    <meta name="description" content="User Engagement Map Project description" />
+    <meta name="description" content="A React and Node.js wearable-product prototype that connected account management in MongoDB to a Google Maps view of user locations and sign-in status." />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/src/html.css" >
     <link rel="stylesheet" href="/src/components/header/header.css" >
@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="/assets/favicon.png" type="image/x-png">
-    <title>Alex Thomas | Portfolio </title>
+    <title>User Engagement Map | Alex Thomas</title>
 </head>
 <body oncontextmenu="return false">
 
@@ -26,79 +26,38 @@
 <!-- header ends -->
 
 <!-- User Engagement Map section start -->
-<section class="project">
-    <div class="dummy-padding">
-        <p><br /></p>
-    </div>
+<main>
+<section class="project project-summary" aria-labelledby="project-title">
+    <nav class="page-parent-nav" aria-label="Parent page">
+      <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+    </nav>
     <div class="heading">
-        <h1>
-            User Engagement Map - Full Stack Web Application
-        </h1>
-        <h3>
-            September 2020
-        </h3>
+        <h1 id="project-title">User Engagement Map</h1>
+        <p>Independent project · July–September 2020</p>
     </div>
     <div class="content">
-        <h2>
-            Project Pipeline:<br /> Backend - Node.js<br />Frontend - React <br />Other - MongoDB, Google Cloud APIs, Postman
-        </h2>
+        <p>After graduating, I wanted to get into the habit of designing and building full-stack applications end to end before starting my first software engineering role. I built a prototype for a wearable product with two views and a shared API. Users could manage their accounts, and the product team could see where users were based and who was signed in.</p>
 
-        <p>
-            <br />
-            A visual map of users for a client to see user whereabouts and activity. User side involves sleek Login and Registration tabs that then stores information in a MongoDB collection. Once logged in Users can change their information as well. With the Google Cloud API, the users coordinates are saved and displayed on the client side map. Both client and user side call on backend to view user activity in real time.
-            <br />
-        </p>
+        <h2>Building the account flow</h2>
+        <p>I built the registration, sign-in, and profile screens in React and connected them to a Node.js API backed by MongoDB. The API used Google’s geocoding results to check that an address was specific enough and in the U.S. It hashed passwords with bcrypt before saving them, including when a user changed their password.</p>
 
-        <h2>
-            <br />
-            Demo
-        </h2>
-
-        <p>
-            <br />
-            Interface to register new users:
-            <ul>
-                <li>Users could sign up using their personal information (username, name, password, U.S. Address)</li>
-                <li>Data validation is in place to ensure information provided meets constraints</li>
-                <li>User data is encrypted to ensure security before transmitting over servers to MongoDB</li>
-            </ul>
-        </p>
         <div class="image-container">
-            <img class="image" src="/assets/projects/user_engagement_map/register.png" />
+            <img class="image" src="/assets/projects/user_engagement_map/register.png" alt="Account registration form">
+        </div>
+        <div class="image-container">
+            <img class="image" src="/assets/projects/user_engagement_map/login.png" alt="Signed-in user profile">
         </div>
 
-        <p>
-            <br />
-            User Homepage for Logged In Users:
-            <ul>
-                <li>Users can log into their previously registerd accounts</li>
-                <li>Users are able to edit their information while logged in, seeing their changes update in real time</li>
-                <li>Data is stored in MongoDB collection maintaining data security from user registration</li>
-            </ul>
-        </p>
+        <h2>Showing location and sign-in status</h2>
+        <p>I saved the coordinates with each account and recalculated them when the user changed their address. The Google Maps view could then plot users from the stored coordinates without geocoding their addresses on every refresh. Marker colors showed the latest recorded sign-in state, which the app updated on sign-in and sign-out.</p>
         <div class="image-container">
-            <img class="image" src="/assets/projects/user_engagement_map/login.png" />
+            <img class="image" src="/assets/projects/user_engagement_map/visualization.png" alt="Map showing user locations">
         </div>
 
-        <p>
-            <br />
-            Client Side Product:
-            <ul>
-                <li>Google Cloud APIs integrate with MongoDB data to display user locations on a map</li>
-                <li>Features real-time updates of user activity and login status</li>
-                <li>Clients are able to see public information of users but not private data</li>
-            </ul>
-        </p>
-        <div class="image-container">
-            <img class="image" src="/assets/projects/user_engagement_map/visualization.png " />
-        </div>
-
-        <h2>Github Repo</h2>
-        <p><a href="https://github.com/athom031/User-Geo-Location-Map" class="project-link">Check It Out!</a></p>
+        <p><a href="https://github.com/athom031/User-Geo-Location-Map">View source code</a></p>
     </div>
 </section>
-<!-- User Engagement Map end -->
-
+</main>
 <!-- footer section starts -->
 <div id="footer"></div>
 <!-- footer section ends -->

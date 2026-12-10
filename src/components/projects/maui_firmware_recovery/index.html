@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How I led development of automated QFIL firmware recovery in the Maui build tool at Meta Reality Labs.">
+    <link rel="stylesheet" href="/src/html.css">
+    <link rel="stylesheet" href="/src/components/header/header.css">
+    <link rel="stylesheet" href="/src/components/footer/footer.css">
+    <link rel="stylesheet" href="/src/components/projects/project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="/assets/favicon.png">
+    <title>Automating firmware recovery at Meta Reality Labs | Alex Thomas</title>
+</head>
+<body>
+    <div id="header"></div>
+
+    <main>
+        <section class="project project-summary" aria-labelledby="project-title">
+            <nav class="page-parent-nav" aria-label="Parent page">
+              <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+            </nav>
+            <div class="heading">
+                <h1 id="project-title">Automating firmware recovery</h1>
+                <p>Meta Reality Labs · 2021–2022</p>
+            </div>
+            <div class="content">
+                <p>As a software engineer at Sigma Connectivity, I worked with Meta Reality Labs on Maui, its internal build tool. The project started with a question. Could Maui automate a Qualcomm firmware flash to help engineers recover devices?</p>
+                <p>Engineers used firmware flashing to get early hardware running and recover devices they could no longer use for development. The manual workflow depended on knowing which firmware matched the device and how to run the flash for that hardware.</p>
+
+                <h2>Making the recovery workflow usable</h2>
+                <p>I investigated whether we could support the process in Maui, then designed and built the QFIL feature with Node.js, Python, and PHP. The main decision was to have the tool identify the connected device and select its firmware. Maui detected the hardware and version, fetched the matching firmware, and invoked the flash. That gave engineers one command to run and took the hardware-specific choices out of their hands.</p>
+
+                <h2>From the first release to broader use</h2>
+                <p>I took the feature from feasibility investigation through internal release and continued supporting engineers who used it. It started with Oculus hardware and later expanded to support <strong>all Meta hardware families</strong>. The workflow was used in about <strong>10,000</strong> device recovery operations.</p>
+
+                <footer aria-label="Further reading">
+                    <p><a href="https://engineering.fb.com/category/developer-tools/">Read more about developer tools at Meta</a></p>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/src/components/projects/project.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="alex thomas, full stack dev, resume, github, portfolio">
-    <meta name="description" content="Audio Signal Processing Project description" />
+    <meta name="description" content="Independent Python audio tools for splitting voice recordings, cutting time ranges, and normalizing batches of MP3s." />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/src/html.css" >
     <link rel="stylesheet" href="/src/components/header/header.css" >
@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="/assets/favicon.png" type="image/x-png">
-    <title>Alex Thomas | Portfolio </title>
+    <title>Audio Signal Processing | Alex Thomas</title>
 </head>
 <body oncontextmenu="return false">
 
@@ -25,148 +25,41 @@
 <div id="header"></div>
 <!-- header ends -->
 
-<!-- Project Audio Signal Processing section start -->
-<section class="project">
-
-    <div class="dummy-padding">
-        <p><br /></p>
-    </div>
-
-    <div class="heading">
-        <h1>
-            Audio Signal Processing
-        </h1>
-        <h3>
-            September 2019
-        </h3>
-    </div>
-
-    <div class="content">
-        <h2>
-            Projects inspired by 2019 Summer Internship with <a href="https://www.knowles.com/">Knowles Intelligent Audio</a>
-        </h2>
-
-        <hr />
-        <p><br /></p>
-
-        <h2>
-            Project Overview
-        </h2>
-
-        <p>
-            <strong>Split Script</strong>
-        </p>
-
-        <ul>
-            <li>
-                Developed a split script similar to technology used in Knowles Data Collection
-            </li>
-            <li>
-                Script is used in automation of training and evaluating voice command technology
-            </li>
-            <li>
-                Takes single audio file and config information to then output each named utterance from test user recording
-            </li>
-            <li>
-                Determines utterances based on silence measurements between each phrase
-            </li>
-        </ul>
-
-        <div class="image-container">
-            <img class="image" src="/assets/projects/audio_signal_processing/split_script.png" />
+<main>
+    <section class="project project-summary" aria-labelledby="project-title">
+        <nav class="page-parent-nav" aria-label="Parent page">
+            <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+        </nav>
+        <div class="heading">
+            <h1 id="project-title">Audio Signal Processing</h1>
+            <p>Internship-inspired independent projects · September 2019</p>
         </div>
+        <div class="content">
+            <p>During my internship at Knowles Intelligent Audio, I worked with tools for preparing voice recordings for training and evaluating voice commands. I built these Python tools independently to apply what I learned to voice recordings and music files.</p>
 
-        <p>
-            <strong>Audio Cutter</strong>
-        </p>
+            <h2>Splitting voice recordings</h2>
+            <p>I built a batch splitter that reads configurable silence and loudness thresholds from a JSON file. It uses pauses to find where utterances begin and end, then exports each one as a separate WAV file. <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/SplitScript">Split Script code</a></p>
 
-        <ul>
-            <li>
-                Designed a Desktop Widget to allow users to cut out unwanted ranges of audio files
-            </li>
-            <li>
-                Allows for easier audio cutting than hand trimming
-            </li>
-        </ul>
+            <div class="image-container">
+                <img class="image" src="/assets/projects/audio_signal_processing/split_script.png" alt="Voice recording splitter output" loading="lazy">
+            </div>
 
-        <div class="image-container">
-            <img class="image" src="/assets/projects/audio_signal_processing/audio_cutter.png" />
+            <h2>Cutting a specific range</h2>
+            <p>I built a Tkinter interface for entering the start and end of a cut. The tool validates the timestamps, joins the audio on either side of the cut, and exports a new MP3. <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/AudioCutter">Audio Cutter code</a></p>
+
+            <div class="image-container">
+                <img class="image" src="/assets/projects/audio_signal_processing/audio_cutter.png" alt="Desktop audio cutter with start and end time fields" loading="lazy">
+            </div>
+
+            <h2>Normalizing a batch of tracks</h2>
+            <p>I built a script that processes a directory of MP3s. It uses PyDub to adjust each file to a configurable target level, then keeps the longest segment identified by its silence detection. <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/TrimSilence">Silence Trimmer code</a></p>
+
+            <div class="image-container">
+                <img class="image" src="/assets/projects/audio_signal_processing/trim_silence.png" alt="Batch silence trimmer output" loading="lazy">
+            </div>
         </div>
-
-        <p><br /></p>
-
-        <p>
-            <strong>Silence Trimmer and Audio Normalizer</strong>
-        </p>
-
-        <ul>
-            <li>
-                Automates audio processing for songs within desired directory
-            </li>
-            <li>
-                Takes collection of audio files to trim out silence and normalize decibel levels
-                by taking audio files and trimming out silence before start and end of song
-            </li>
-        </ul>
-
-        <div class="image-container">
-            <img class="image" src="/assets/projects/audio_signal_processing/trim_silence.png" />
-        </div>
-
-        <h2>
-            Technical Achievements
-        </h2>
-
-        <ul>
-            <li>
-                Developed proficiency in utilizing audio processing APIs, specifically Audio Segment and PyDub, enabling efficient manipulation and analysis of audio data
-            </li>
-            <li>
-                Learned how to develop desktop applications with a user-friendly GUI
-            </li>
-            <li>
-                Optimized company audio parsing scripts, addressing inefficiencies and removing bottlenecks, resulting in a signficant <strong>1.3x Speedup</strong>
-            </li>
-        </ul>
-
-        <h2>
-            Impact
-        </h2>
-
-        <ul>
-            <li>
-                Projects serve as a comprehensive summary of experience gained during first technical internship
-            </li>
-            <li>
-                Demonstrated a proactive approach to explore how learning could be combined with outside passions
-            </li>
-            <li>
-                Further highlighted drive to continue developing software that aligns with personal interests and expanding skill sets
-            </li>
-            <li>
-                Capitalized on opportunity to understand inner workings of company tooling and seeking opportunities for improvement and optimization
-            </li>
-        </ul>
-
-        <h2>
-            Link to Project
-        </h2>
-
-        <ul>
-            <li>
-                <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/SplitScript">Split Script</a>
-            </li>
-            <li>
-                <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/AudioCutter">Audio Cutter</a>
-            </li>
-            <li>
-                <a href="https://github.com/athom031/Intern-Audio-Scripts/tree/master/TrimSilence">Silence Trimmer/Audio Normalizer</a>
-            </li>
-        </ul>
-
-    </div>
-</section>
-<!-- Project Audio Signal Processing  end -->
+    </section>
+</main>
 
 <!-- footer section starts -->
 <div id="footer"></div>

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "AI and ML",
+    "placement": "unlisted",
+    "desc": "Implemented AI/ML projects in Python, including a dynamic chatbot, a Nearest Neighbor Classifier, and an 8-Puzzle Problem Solver.",
+    "image": "AI_and_ML",
+    "links": {
+      "view": "./ai_and_ml/",
+      "code": "https://github.com/athom031/Artificial-Intelligence-Machine-Learning"
+    }
+  },
+  {
+    "name": "Embedded Systems",
+    "placement": "unlisted",
+    "desc": "Developed embedded systems projects covering hardware-software integration and real-time system design using C and the ATMega microcontroller.",
+    "image": "Embedded_Systems",
+    "links": {
+      "view": "./embedded_systems/",
+      "code": "https://github.com/athom031/Embedded-Systems"
+    }
+  },
+  {
+    "name": "Oven Ready Bakes",
+    "placement": "unlisted",
+    "desc": "Static web page for a baking startup, built with React to showcase baked items, contact bakers, and enable order submissions with Google API integration.",
+    "image": "Oven_Ready_Bakes",
+    "links": {
+      "view": "https://ovenreadybakes.com/",
+      "code": "https://github.com/athom031/Oven-Ready-Bakes"
+    }
+  },
+  {
+    "name": "My Github Page",
+    "placement": "unlisted",
+    "desc": "Interactive portfolio showcasing my work and technical experience, revamped in 2024 from a Jekyll blog to a dynamic React app for a better user experience.",
+    "image": "Alex_Thomas_Portfolio",
+    "links": {
+      "view": "https://athom031.github.io/",
+      "code": "https://github.com/athom031/athom031.github.io"
+    }
+  }
+]

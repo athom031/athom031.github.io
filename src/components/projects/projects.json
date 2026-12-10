@@ -1,41 +1,49 @@
 [
   {
-    "name": "Local Kitchens",
-    "isOnHome": "true",
-    "desc": "Developed full-stack applications as Senior Software Engineer, working on kiosks, mobile app, website, integrations, and SMS. Contributed to the rewards program and app rebrand using TypeScript, Python, Elixir, and React Native.",
+    "name": "Improving mobile ordering",
+    "placement": "featured",
+    "displayOrder": 2,
+    "origin": "Professional work",
+    "context": "Local Kitchens",
+    "desc": "A React Native rebrand that simplified the bag and checkout, consolidated Android and iOS components, and reduced compute time by 20%.",
     "image": "Local_Kitchens",
-    "category": ["fullstack", "app", "work"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://www.localkitchens.com/order/store/sanbruno/popular"
+      "view": "/src/components/projects/local_kitchens_mobile_ordering/"
     }
   },
   {
     "name": "Dream Team Transfers",
-    "isOnHome": "true",
-    "desc": "Full-stack app simulating soccer transfers with real-life data from Transfermarkt, built using Python, React, and PouchDB.",
+    "placement": "featured",
+    "displayOrder": 3,
+    "origin": "Independent project",
+    "desc": "A React transfer simulator for the 2026/27 Premier League that loads player data prepared in Python and saves squad rebuilds locally in IndexedDB.",
     "image": "Dream_Team_Transfers",
-    "category": ["fullstack"],
     "links": {
       "view": "https://dream-team-transfers.netlify.app/",
       "code": "https://github.com/athom031/Dream-Team-Transfers"
     }
   },
   {
-    "name": "Meta RL DevInfra",
-    "isOnHome": "true",
-    "desc": "Built and optimized web tools for Reality Labs, including Dogfooding Hub and CI systems, using React, GraphQL, Hack, Python, and MySQL to reduce runtime by 70% and improve developer efficiency across Meta's device ecosystem.",
+    "name": "Firmware recovery",
+    "placement": "featured",
+    "displayOrder": 1,
+    "origin": "Professional work",
+    "context": "Meta Reality Labs",
+    "desc": "A developer tool that automated firmware restoration across all Meta hardware families and supported about 10,000 recovery operations.",
     "image": "Meta_RL_DevInfra",
-    "category": ["work", "fullstack"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://engineering.fb.com/category/developer-tools/"
+      "view": "/src/components/projects/maui_firmware_recovery/"
     }
   },
   {
     "name": "Prop Ellrs Tabletop",
-    "isOnHome": "false",
-    "desc": "Interactive web app simulating a toy robot's navigation on a 5x5 tabletop grid, built using React with intuitive controls and logic to ensure the robot stays on the grid.",
+    "placement": "other",
+    "projectDate": "2024-06",
+    "origin": "Interview exercise",
+    "desc": "A React simulator that moves a toy robot around a 5×5 grid and keeps it within the tabletop boundaries.",
     "image": "Prop_Ellrs_Tabletop",
-    "category": ["static"],
     "links": {
       "view": "https://prop-ellrs-tabletop.netlify.app/",
       "code": "https://github.com/athom031/Prop_Ellrs_Tabletop/tree/main"
@@ -43,43 +51,23 @@
   },
   {
     "name": "GIPHY Search Engine",
-    "isOnHome": "false",
-    "desc": "Search engine for discovering trending GIFs using the GIPHY API. Built with React for real-time updates, featuring debounced search and a sleek display.",
+    "placement": "other",
+    "projectDate": "2024-05",
+    "origin": "Interview exercise",
+    "desc": "A React app for browsing trending GIFs and searching the GIPHY API.",
     "image": "GIPHY_Search_Engine",
-    "category": ["static"],
     "links": {
       "view": "https://giphy-trending-search.netlify.app/",
       "code": "https://github.com/athom031/GIPHY_Search_Engine"
     }
   },
   {
-    "name": "Oven Ready Bakes",
-    "isOnHome": "true",
-    "desc": "Static web page for a baking startup, built with React to showcase baked items, contact bakers, and enable order submissions with Google API integration.",
-    "image": "Oven_Ready_Bakes",
-    "category": ["static"],
-    "links": {
-      "view": "https://ovenreadybakes.com/",
-      "code": "https://github.com/athom031/Oven-Ready-Bakes"
-    }
-  },
-  {
-    "name": "My Github Page",
-    "isOnHome": "false",
-    "desc": "Interactive portfolio showcasing my work and technical experience, revamped in 2024 from a Jekyll blog to a dynamic React app for a better user experience.",
-    "image": "Alex_Thomas_Portfolio",
-    "category": ["static"],
-    "links": {
-      "view": "https://athom031.github.io/",
-      "code": "https://github.com/athom031/athom031.github.io"
-    }
-  },
-  {
     "name": "Expense Management",
-    "isOnHome": "false",
-    "desc": "Full-stack app using indexedDB for reliable expense data storage and CRUD operations, with a user-friendly UI/UX built in React.",
+    "placement": "other",
+    "projectDate": "2023-10",
+    "origin": "Interview exercise",
+    "desc": "A React app for adding, editing, and deleting expenses stored locally in IndexedDB.",
     "image": "Expense_Management",
-    "category": ["fullstack"],
     "links": {
       "view": "https://expense-management-application.netlify.app/",
       "code": "https://github.com/athom031/Expense-Management-Application"
@@ -87,90 +75,80 @@
   },
   {
     "name": "Twitter Search Engine",
-    "isOnHome": "true",
-    "desc": "Full-stack app using a Lucene index built on Twitter Crawler data for an efficient search engine, integrated into a Spring Boot and Node.js backend with an Angular front end.",
+    "placement": "featured",
+    "displayOrder": 4,
+    "origin": "University project",
+    "desc": "A web app that searches 9 million tweets by keyword using Lucene, with a Spring Boot API and an Angular frontend.",
     "image": "Twitter_Search_Engine",
-    "category": ["fullstack"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/twitter_search_engine",
+      "view": "/src/components/projects/twitter_search_engine/",
       "code": "https://github.com/athom031/Twitter-Search-Engine"
     }
   },
   {
     "name": "Android Time Tracker",
-    "isOnHome": "false",
-    "desc": "Android app built in Kotlin for employees to log hours, using a locally hosted SQLite database and incorporating a shake-to-start feature.",
+    "placement": "other",
+    "projectDate": "2020-11",
+    "origin": "Independent project",
+    "context": "Work-inspired",
+    "desc": "An Android app built in Java that tracks work hours, saves daily totals in SQLite, and lets users start or stop the timer by shaking the phone.",
     "image": "Android_Time_Tracker",
-    "category": ["work", "app"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/android_time_tracker",
+      "view": "/src/components/projects/android_time_tracker/",
       "code": "https://github.com/athom031/Time-Tracker"
     }
   },
   {
     "name": "User Engagement Map",
-    "isOnHome": "true",
-    "desc": "Full-stack app visualizing real-time user engagement and registration, built with React, Node.js, MongoDB, and Google Cloud APIs.",
+    "placement": "featured",
+    "displayOrder": 5,
+    "origin": "Independent project",
+    "desc": "A React and Node.js prototype that connects account management in MongoDB to a Google Maps view of user locations and sign-in status.",
     "image": "User_Engagement_Map",
-    "category": ["fullstack"],
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/user_engagement_map",
+      "view": "/src/components/projects/user_engagement_map/",
       "code": "https://github.com/athom031/User-Geo-Location-Map"
     }
   },
   {
-    "name": "Krazy Kitchen Game",
-    "isOnHome": "false",
-    "desc": "Multiplayer Unity game with Photon networking for online play. Led a team of 5 engineers as Scrum Master, managing development and process.",
+    "name": "Krazy Kitchen",
+    "placement": "other",
+    "projectDate": "2020-06",
+    "origin": "University project",
+    "desc": "A cooperative Unity cooking game with online multiplayer via Photon. I led the five-person engineering team as Scrum Master.",
     "image": "Krazy_Kitchen_Game",
-    "category": ["course"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/krazy_kitchen_game",
+      "view": "/src/components/projects/krazy_kitchen_game/",
       "code": "https://github.com/athom031/Krazy-Kitchen"
     }
   },
   {
-    "name": "AI and ML",
-    "isOnHome": "false",
-    "desc": "Implemented AI/ML projects in Python, including a dynamic chatbot, a Nearest Neighbor Classifier, and an 8-Puzzle Problem Solver.",
-    "image": "AI_and_ML",
-    "category": ["course"],
-    "links": {
-      "view": "https://athom031.github.io/src/components/projects/ai_and_ml",
-      "code": "https://github.com/athom031/Artificial-Intelligence-Machine-Learning"
-    }
-  },
-  {
-    "name": "Embedded Systems",
-    "isOnHome": "false",
-    "desc": "Developed embedded systems projects covering hardware-software integration and real-time system design using C and the ATMega microcontroller.",
-    "image": "Embedded_Systems",
-    "category": ["course", "hardware"],
-    "links": {
-      "view": "https://athom031.github.io/src/components/projects/embedded_systems",
-      "code": "https://github.com/athom031/Embedded-Systems"
-    }
-  },
-  {
     "name": "Audio Signal Processing",
-    "isOnHome": "false",
-    "desc": "Suite of audio processing tools created with Python scripts and interactive GUIs, inspired by my internship work.",
+    "placement": "other",
+    "projectDate": "2019-09",
+    "origin": "Independent project",
+    "context": "Internship-inspired",
+    "desc": "Python tools that split voice recordings into individual utterances, cut audio through a desktop interface, and normalize volume across a batch of MP3s.",
     "image": "Audio_Signal_Processing",
-    "category": ["work"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/audio_signal_processing",
+      "view": "/src/components/projects/audio_signal_processing/",
       "code": "https://github.com/athom031/Intern-Audio-Scripts/"
     }
   },
   {
-    "name": "BoxBot Hackathon",
-    "isOnHome": "false",
-    "desc": "Bluetooth-controlled RC car built using Arduino IDE, winning Best Hardware Hack at Citrus Hack 2017. Developed in a team of four engineers.",
+    "name": "BoxBot",
+    "placement": "featured",
+    "displayOrder": 6,
+    "origin": "Hackathon project",
+    "desc": "An Arduino car controlled by an Android phone over Bluetooth. Winner of Best Hardware Hack at Cutie Hack IV.",
     "image": "Box_Bot_Hackathon",
-    "category": ["course", "hardware"],
+    "viewLabel": "Write-up",
     "links": {
-      "view": "https://athom031.github.io/src/components/projects/box_bot_hackathon",
-      "code": "https://devpost.com/software/box-bot"
+      "view": "/src/components/projects/box_bot_hackathon/"
     }
   }
 ]

@@ -1,149 +1,55 @@
-<!-- twitter search engine page html  -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="alex thomas, full stack dev, resume, github, portfolio">
-    <meta name="description" content="Twitter Search Engine Project description" />
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="/src/html.css" >
-    <link rel="stylesheet" href="/src/components/header/header.css" >
-    <link rel="stylesheet" href="/src/components/footer/footer.css" >
-    <link rel="stylesheet" href="/src/components/projects/project.css" >
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="/assets/favicon.png" type="image/x-png">
-    <title>Alex Thomas | Portfolio </title>
+    <meta name="description" content="How an undergrad information retrieval project became a web app for searching historical tweets with Lucene, Spring Boot, and Angular.">
+    <link rel="stylesheet" href="/src/html.css">
+    <link rel="stylesheet" href="/src/components/header/header.css">
+    <link rel="stylesheet" href="/src/components/footer/footer.css">
+    <link rel="stylesheet" href="/src/components/projects/project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="/assets/favicon.png">
+    <title>Twitter Search Engine | Alex Thomas</title>
 </head>
-<body oncontextmenu="return false">
+<body>
+    <div id="header"></div>
 
-<!-- header starts -->
-<div id="header"></div>
-<!-- header ends -->
+    <main>
+        <section class="project project-summary" aria-labelledby="project-title">
+            <nav class="page-parent-nav" aria-label="Parent page">
+              <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+            </nav>
+            <div class="heading">
+                <h1 id="project-title">Twitter Search Engine</h1>
+                <p>University project</p>
+            </div>
+            <div class="content">
+                <p>I went back to an unfinished project from my undergrad information retrieval class because I wanted to finish what we started. I wanted to take it from a set of downloaded tweets to a web app where someone could type a keyword and see the matches.</p>
 
-<!-- Twitter Search Engine section start -->
-<section class="project">
-    <div class="dummy-padding">
-        <p><br /></p>
-    </div>
-    <div class="heading">
-        <h1>
-            Twitter Search Engine - Full Stack Web Application
-        </h1>
-        <h3>
-            June 2021
-        </h3>
-    </div>
-    <div class="content">
-        <h2>
-            Project Pipeline:<br/>Backend - Spring / Node.js <br/>Frontend - Angular <br/>Other - Lucene, Twitter Dev API, Twitter 4j
-        </h2>
+                <h2>Making tweets searchable</h2>
+                <p>The original Twitter4J crawl collected about <strong>9 million</strong> tweets. Saving them as JSON Lines let us build the Lucene index from local files. We indexed the tweet text for keyword search and used timestamps to give newer matches more weight. We also kept the original tweet ID in the index so the app could display the tweet. <a href="https://github.com/athom031/Twitter-Search-Engine/blob/master/search_back_end/src/main/java/LuceneBuilder.java">Lucene implementation</a></p>
 
-        <p>
-            <br />
-            A search engine for crawled tweet data. With a Lucene Index, this search engine has the ability to search millions of tweets and return the most recent and relevant results based on a user query.
-        </p>
+                <h2>Building the search experience</h2>
+                <p>I worked on connecting the index to a Spring Boot search endpoint. It looks through up to 50 ranked hits, skips duplicate tweet IDs, and returns up to ten distinct matches. <a href="https://github.com/athom031/Twitter-Search-Engine/blob/master/search_back_end/src/main/java/com/example/restservicecors/TweetListController.java">Search endpoint</a></p>
 
-        <div class="image-container">
-            <img class="image" src="/assets/projects/twitter_search_engine/front_end_search.png" />
-        </div>
+                <p>I finished the Angular interface, which sends keyword queries to Spring Boot and embeds the original tweets using the returned IDs. When a query finds no matches, the interface shows a no-results message. <a href="https://github.com/athom031/Twitter-Search-Engine/tree/master/angular_search_front_end/src/app">Angular interface</a></p>
 
-        <h2>
-            Crawling Twitter Data
-        </h2>
+                <div class="image-container">
+                    <img class="image" src="/assets/projects/twitter_search_engine/front_end_search.png" alt="Original Angular search form" loading="lazy">
+                </div>
+                <div class="image-container">
+                    <img class="image" src="/assets/projects/twitter_search_engine/front_end_result.png" alt="Historical search results displayed as embedded tweets" loading="lazy">
+                </div>
 
-        <p>
-            <br />
-            To crawl twitter, a connection to the Twitter API using a Twitter 4j object and developer keys was made, opening up a stream of tweets. For the tweets, there are two explicit parameters:
-        <p>
+                <p><a href="https://github.com/athom031/Twitter-Search-Engine">View source code</a></p>
+            </div>
+        </section>
+    </main>
 
-        <ul>
-            <li>Tweets tagged with “English” language</li>
-            <li>GPS bounding box within U.S.A.</li>
-        </ul>
+    <div id="footer"></div>
 
-        <p>
-            <br />
-            Example cralwed tweets are located <a href="https://github.com/athom031/Twitter-Search-Engine/tree/master/crawl_index/data-sample" class="project-link">here</a>.
-        </p>
-
-        <p>
-            <br />
-            Initially, crawled data also included:
-        </p>
-
-        <ul>
-            <li>Datetime</li>
-            <li>Geolocation (Latitude, Longitude)</li>
-            <li>User</li>
-        </ul>
-
-        <p>
-            <br />
-            But embedding tweets in the front-end application only need the unique Tweet ID.
-            <br/>
-            Text and timestamp are kept as parameters for the actual search feature (returning most recent tweets).
-            <br/>
-            <br/>
-        </p>
-
-        <h2>Indexing Data with Lucene</h2>
-
-        <p>
-            <br />
-            The index structure generated uses the Lucene library object IndexWriter. The index is built by loading all of the .JSON objects in the .JSON line formatted files into memory which are then parsed to create documents for the lucene index.
-            <br/>
-            When a .JSON object (a Tweet) is parsed, the text of the Tweet is stored as a TextField in the index’s document. This is the baseline used when searching the index later. The ID is not used in the tweet itself but is primarily used when representing the tweet on the front end. The timestamp of the Tweet is stored twice: once as a NumericDocValuesField (used for search score boosting) and once as a LongPoint (for drill down serach functionality).
-            <br />
-            <br />
-        <p>
-
-        <h2>Spring Boot Backend</h2>
-
-        <p>
-            <br />
-            The LuceneBuilder Class was manipulated to fit the contraints of the Spring framework to create a working backend for search queries. But the default Spring framework proved erraneous due to the front end and back end being on local host in development. This meant that cross origin request errors were not linking the front end and backend properly. Therefore a more specialized <a href="https://spring.io/guides/gs/rest-service-cors/" class="project-link">framework</a> was used.
-        </p>
-
-        <div class="image-container">
-            <img class="image" src="/assets/projects/twitter_search_engine/back_end.png" />
-        </div>
-
-        <h2>Angular Frontend</h2>
-
-        <p>
-            <br />
-            The Angular twitter embed component made displaying the relevant tweets quite easy. The only difficulty was that the entire project, initially, was collecting different tweet data. So the Twitter Crawl and Index had to be changed accordingly.
-            <br />
-            The website changes based on the current state of the App class (depending on whether or not a user has entered a query). Once the query is submitted, it calls the front end to get the ID’s of the 10 most relevant tweets, and uses the embed component to display the tweets in a familiar way.
-        </p>
-
-        <div class="image-container">
-            <img class="image" src="/assets/projects/twitter_search_engine/front_end_result.png" />
-        </div>
-
-        <h2>Github Repo</h2>
-        <p><a href="https://github.com/athom031/Twitter-Search-Engine" class="project-link">Check It Out!</a></p>
-    </div>
-</section>
-<!-- Twitter Search Engine end -->
-
-<!-- footer section starts -->
-<div id="footer"></div>
-<!-- footer section ends -->
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-
-<!-- jquery cdn -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="/src/components/projects/project.js"></script>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/src/components/projects/project.js"></script>
 </body>
 </html>

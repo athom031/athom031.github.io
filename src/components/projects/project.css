@@ -1,22 +1,20 @@
 /* project page stylesheet */
 
-section.project a {
-  text-decoration: none;
-  color: var(--base-light-blue);
-}
-
-section.project a:hover {
-  text-decoration: none;
-  color: var(--base-readable-blue);
-}
-
 section.project .dummy-padding {
   padding-top: 4.5rem;
+}
+
+section.project .page-parent-nav {
+  padding-inline: 15vw;
 }
 
 section.project .heading {
   padding-top: 2rem;
   border-top: 2px solid var(--base-dark-blue);
+}
+
+section.project .heading-without-border {
+  border-top: 0;
 }
 
 section.project .heading h1 {
@@ -41,7 +39,7 @@ section.project .content p {
   text-transform: none;
 }
 
-section.project .content ul, li {
+section.project .content li {
   font-size: 2rem;
   margin-left: 3rem;
   text-align: left;
@@ -75,4 +73,85 @@ section.project .gif {
   width: 25vw;
   height: 100%;
   border-radius: 10px;
+}
+
+section.project .content iframe {
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 1.5rem 0;
+}
+
+section.project .content a {
+  color: var(--text-link-color);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  transition: color .2s ease;
+}
+
+section.project .content a:is(:hover, :focus-visible) {
+  color: var(--text-link-hover-color);
+}
+
+section.project .content a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+section.project-summary {
+  margin-top: 6.5rem;
+  padding-bottom: 5rem;
+}
+
+section.project-summary .heading {
+  border-top: 0;
+  text-align: center;
+}
+
+section.project-summary .heading h1 {
+  font-size: clamp(3rem, 5vw, 4rem);
+  line-height: 1.2;
+  text-transform: none;
+}
+
+section.project-summary .heading p {
+  margin-top: 1rem;
+  color: var(--base-dark-blue);
+  font-size: 1.5rem;
+  text-transform: none;
+}
+
+section.project-summary .content {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 0;
+}
+
+section.project-summary .content h2 {
+  margin-top: 2rem;
+  text-transform: none;
+}
+
+section.project-summary .content p {
+  margin-top: .8rem;
+  font-size: 1.7rem;
+  line-height: 1.65;
+}
+
+section.project-summary .content strong {
+  text-transform: inherit;
+}
+
+section.project-summary .content .image {
+  width: 100%;
+  height: auto;
+}
+
+section.project-summary .page-parent-nav {
+  max-width: 72rem;
+  padding-inline: 0;
+}
+
+section.project-summary .page-parent-nav + .heading {
+  padding-top: .5rem;
 }

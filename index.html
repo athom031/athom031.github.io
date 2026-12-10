@@ -11,6 +11,7 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/src/html.css" >
     <link rel="stylesheet" href="/src/index.css">
+    <link rel="stylesheet" href="/src/components/projects/cards.css">
     <link rel="stylesheet" href="/src/components/header/header.css">
     <link rel="stylesheet" href="/src/components/footer/footer.css">
     <!-- Font Awesome -->
@@ -25,12 +26,13 @@
 <div id="header"></div>
 <!-- header ends -->
 
+<main>
 <!-- hero section starts -->
 <section class="home" id="home">
     <div id="particles-js"></div>
 
     <div class="content">
-    <h2>Hey There!<br/> I'm Alex Thomas</h2>
+    <h1>Hey There!<br/> I'm Alex Thomas</h1>
     <p>i am into <span class="typing-text"></span></p>
     <div class="socials">
         <ul class="social-icons">
@@ -100,17 +102,97 @@
 <!-- projects section starts -->
 <section class="projects" id="projects">
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> <span>Technical</span> Projects</h2>
+  <h2 class="heading"><i class="fas fa-laptop-code" aria-hidden="true"></i> <span>Technical</span> Projects</h2>
 
-  <div class="box-container">
+  <div class="project-grid" data-project-placement="featured">
+    <!-- BEGIN GENERATED PROJECTS: featured -->
+    <article class="project-card">
+      <img src="/assets/projects/tiles/Meta_RL_DevInfra.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>Firmware recovery</h3>
+          <p class="project-card-context">Meta Reality Labs · Professional work</p>
+        </div>
+        <p class="project-card-description">A developer tool that automated firmware restoration across all Meta hardware families and supported about 10,000 recovery operations.</p>
+        <div class="project-card-actions">
+          <a href="/src/components/projects/maui_firmware_recovery/" aria-label="Write-up — Firmware recovery"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="/assets/projects/tiles/Local_Kitchens.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>Improving mobile ordering</h3>
+          <p class="project-card-context">Local Kitchens · Professional work</p>
+        </div>
+        <p class="project-card-description">A React Native rebrand that simplified the bag and checkout, consolidated Android and iOS components, and reduced compute time by 20%.</p>
+        <div class="project-card-actions">
+          <a href="/src/components/projects/local_kitchens_mobile_ordering/" aria-label="Write-up — Improving mobile ordering"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="/assets/projects/tiles/Dream_Team_Transfers.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>Dream Team Transfers</h3>
+          <p class="project-card-context">Independent project</p>
+        </div>
+        <p class="project-card-description">A React transfer simulator for the 2026/27 Premier League that loads player data prepared in Python and saves squad rebuilds locally in IndexedDB.</p>
+        <div class="project-card-actions">
+          <a href="https://dream-team-transfers.netlify.app/" aria-label="View project — Dream Team Transfers"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+          <a href="https://github.com/athom031/Dream-Team-Transfers" aria-label="Source code — Dream Team Transfers"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="/assets/projects/tiles/Twitter_Search_Engine.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>Twitter Search Engine</h3>
+          <p class="project-card-context">University project</p>
+        </div>
+        <p class="project-card-description">A web app that searches 9 million tweets by keyword using Lucene, with a Spring Boot API and an Angular frontend.</p>
+        <div class="project-card-actions">
+          <a href="/src/components/projects/twitter_search_engine/" aria-label="Write-up — Twitter Search Engine"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+          <a href="https://github.com/athom031/Twitter-Search-Engine" aria-label="Source code — Twitter Search Engine"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="/assets/projects/tiles/User_Engagement_Map.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>User Engagement Map</h3>
+          <p class="project-card-context">Independent project</p>
+        </div>
+        <p class="project-card-description">A React and Node.js prototype that connects account management in MongoDB to a Google Maps view of user locations and sign-in status.</p>
+        <div class="project-card-actions">
+          <a href="/src/components/projects/user_engagement_map/" aria-label="View project — User Engagement Map"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+          <a href="https://github.com/athom031/User-Geo-Location-Map" aria-label="Source code — User Engagement Map"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="/assets/projects/tiles/Box_Bot_Hackathon.png" alt="" loading="lazy">
+      <div class="project-card-content">
+        <div class="project-card-heading">
+          <h3>BoxBot</h3>
+          <p class="project-card-context">Hackathon project</p>
+        </div>
+        <p class="project-card-description">An Arduino car controlled by an Android phone over Bluetooth. Winner of Best Hardware Hack at Cutie Hack IV.</p>
+        <div class="project-card-actions">
+          <a href="/src/components/projects/box_bot_hackathon/" aria-label="Write-up — BoxBot"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+        </div>
+      </div>
+    </article>
+    <!-- END GENERATED PROJECTS: featured -->
+  </div>
 
-</div>
-
-<div class="viewall">
-  <a href="/src/components/projects/" class="btn"><span>View All</span>
-    <i class="fas fa-arrow-right"></i>
-  </a>
-</div>
+  <div class="project-navigation">
+    <a href="/src/components/projects/">View All <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
 
 </section>
 <!-- projects section ends -->
@@ -128,7 +210,7 @@
         </div>
         <div class="desc">
             <h3>Fullstack Engineer</h3>
-            <p>April 2025 - Present</p>
+            <p>April 2025 – July 2026</p>
         </div>
       </div>
     </div>
@@ -140,7 +222,7 @@
         </div>
         <div class="desc">
             <h3>Senior Software Engineer (Fullstack)</h3>
-            <p>July 2024 - December 2024</p>
+            <p>July 2024 – December 2024</p>
         </div>
       </div>
     </div>
@@ -148,7 +230,7 @@
     <div class="container right">
       <div class="content">
         <div class="tag">
-          <h2>Meta Reality Labs (Faceboook)</h2>
+          <h2>Meta Reality Labs (Facebook)</h2>
         </div>
         <div class="desc">
             <h3>Full-Stack Web Developer</h3>
@@ -207,6 +289,7 @@
 
 </section>
 <!-- experience section ends -->
+</main>
 
 <!-- footer section starts -->
 <div id="footer"></div>

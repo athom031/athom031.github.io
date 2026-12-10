@@ -5,16 +5,17 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="alex thomas, full stack dev, resume, github, portfolio">
-    <meta name="description" content="Page for viewing all projects" />
+    <meta name="description" content="Highlighted and other technical projects by Alex Thomas." />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/src/html.css" >
     <link rel="stylesheet" href="/src/components/header/header.css" >
     <link rel="stylesheet" href="/src/components/footer/footer.css" >
     <link rel="stylesheet" href="/src/components/projects/style.css" >
+    <link rel="stylesheet" href="/src/components/projects/cards.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link id='favicon' rel="shortcut icon" href="/assets/favicon.png" type="image/x-png">
-    <title>Alex Thomas | Portfolio </title>
+    <title>Technical Projects | Alex Thomas</title>
 </head>
 <body oncontextmenu="return false">
 
@@ -22,37 +23,192 @@
 <div id="header"></div>
 <!-- header ends -->
 
-<!-- projects project section starts -->
-<section class="projects" id="projects">
+<main class="projects" id="projects">
+  <section aria-labelledby="highlighted-projects">
+    <h1 id="highlighted-projects" class="heading"><i class="fas fa-laptop-code" aria-hidden="true"></i> Highlighted <span>Projects</span></h1>
+    <div class="project-grid" data-project-placement="featured">
+      <!-- BEGIN GENERATED PROJECTS: featured -->
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Meta_RL_DevInfra.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>Firmware recovery</h2>
+            <p class="project-card-context">Meta Reality Labs · Professional work</p>
+          </div>
+          <p class="project-card-description">A developer tool that automated firmware restoration across all Meta hardware families and supported about 10,000 recovery operations.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/maui_firmware_recovery/" aria-label="Write-up — Firmware recovery"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Local_Kitchens.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>Improving mobile ordering</h2>
+            <p class="project-card-context">Local Kitchens · Professional work</p>
+          </div>
+          <p class="project-card-description">A React Native rebrand that simplified the bag and checkout, consolidated Android and iOS components, and reduced compute time by 20%.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/local_kitchens_mobile_ordering/" aria-label="Write-up — Improving mobile ordering"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Dream_Team_Transfers.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>Dream Team Transfers</h2>
+            <p class="project-card-context">Independent project</p>
+          </div>
+          <p class="project-card-description">A React transfer simulator for the 2026/27 Premier League that loads player data prepared in Python and saves squad rebuilds locally in IndexedDB.</p>
+          <div class="project-card-actions">
+            <a href="https://dream-team-transfers.netlify.app/" aria-label="View project — Dream Team Transfers"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+            <a href="https://github.com/athom031/Dream-Team-Transfers" aria-label="Source code — Dream Team Transfers"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Twitter_Search_Engine.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>Twitter Search Engine</h2>
+            <p class="project-card-context">University project</p>
+          </div>
+          <p class="project-card-description">A web app that searches 9 million tweets by keyword using Lucene, with a Spring Boot API and an Angular frontend.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/twitter_search_engine/" aria-label="Write-up — Twitter Search Engine"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+            <a href="https://github.com/athom031/Twitter-Search-Engine" aria-label="Source code — Twitter Search Engine"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/User_Engagement_Map.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>User Engagement Map</h2>
+            <p class="project-card-context">Independent project</p>
+          </div>
+          <p class="project-card-description">A React and Node.js prototype that connects account management in MongoDB to a Google Maps view of user locations and sign-in status.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/user_engagement_map/" aria-label="View project — User Engagement Map"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+            <a href="https://github.com/athom031/User-Geo-Location-Map" aria-label="Source code — User Engagement Map"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Box_Bot_Hackathon.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h2>BoxBot</h2>
+            <p class="project-card-context">Hackathon project</p>
+          </div>
+          <p class="project-card-description">An Arduino car controlled by an Android phone over Bluetooth. Winner of Best Hardware Hack at Cutie Hack IV.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/box_bot_hackathon/" aria-label="Write-up — BoxBot"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+          </div>
+        </div>
+      </article>
+      <!-- END GENERATED PROJECTS: featured -->
+    </div>
+  </section>
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+  <section class="other-projects" aria-labelledby="other-projects">
+    <h2 id="other-projects" class="heading">Other Work</h2>
+    <div class="project-grid" data-project-placement="other">
+      <!-- BEGIN GENERATED PROJECTS: other -->
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Prop_Ellrs_Tabletop.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>Prop Ellrs Tabletop</h3>
+            <p class="project-card-context">Interview exercise</p>
+          </div>
+          <p class="project-card-description">A React simulator that moves a toy robot around a 5×5 grid and keeps it within the tabletop boundaries.</p>
+          <div class="project-card-actions">
+            <a href="https://prop-ellrs-tabletop.netlify.app/" aria-label="View project — Prop Ellrs Tabletop"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+            <a href="https://github.com/athom031/Prop_Ellrs_Tabletop/tree/main" aria-label="Source code — Prop Ellrs Tabletop"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/GIPHY_Search_Engine.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>GIPHY Search Engine</h3>
+            <p class="project-card-context">Interview exercise</p>
+          </div>
+          <p class="project-card-description">A React app for browsing trending GIFs and searching the GIPHY API.</p>
+          <div class="project-card-actions">
+            <a href="https://giphy-trending-search.netlify.app/" aria-label="View project — GIPHY Search Engine"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+            <a href="https://github.com/athom031/GIPHY_Search_Engine" aria-label="Source code — GIPHY Search Engine"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Expense_Management.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>Expense Management</h3>
+            <p class="project-card-context">Interview exercise</p>
+          </div>
+          <p class="project-card-description">A React app for adding, editing, and deleting expenses stored locally in IndexedDB.</p>
+          <div class="project-card-actions">
+            <a href="https://expense-management-application.netlify.app/" aria-label="View project — Expense Management"><i class="fas fa-eye" aria-hidden="true"></i> View</a>
+            <a href="https://github.com/athom031/Expense-Management-Application" aria-label="Source code — Expense Management"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Android_Time_Tracker.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>Android Time Tracker</h3>
+            <p class="project-card-context">Work-inspired · Independent project</p>
+          </div>
+          <p class="project-card-description">An Android app built in Java that tracks work hours, saves daily totals in SQLite, and lets users start or stop the timer by shaking the phone.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/android_time_tracker/" aria-label="Write-up — Android Time Tracker"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+            <a href="https://github.com/athom031/Time-Tracker" aria-label="Source code — Android Time Tracker"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Krazy_Kitchen_Game.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>Krazy Kitchen</h3>
+            <p class="project-card-context">University project</p>
+          </div>
+          <p class="project-card-description">A cooperative Unity cooking game with online multiplayer via Photon. I led the five-person engineering team as Scrum Master.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/krazy_kitchen_game/" aria-label="Write-up — Krazy Kitchen"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+            <a href="https://github.com/athom031/Krazy-Kitchen" aria-label="Source code — Krazy Kitchen"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="/assets/projects/tiles/Audio_Signal_Processing.png" alt="" loading="lazy">
+        <div class="project-card-content">
+          <div class="project-card-heading">
+            <h3>Audio Signal Processing</h3>
+            <p class="project-card-context">Internship-inspired · Independent project</p>
+          </div>
+          <p class="project-card-description">Python tools that split voice recordings into individual utterances, cut audio through a desktop interface, and normalize volume across a batch of MP3s.</p>
+          <div class="project-card-actions">
+            <a href="/src/components/projects/audio_signal_processing/" aria-label="Write-up — Audio Signal Processing"><i class="fas fa-book" aria-hidden="true"></i> Write-up</a>
+            <a href="https://github.com/athom031/Intern-Audio-Scripts/" aria-label="Source code — Audio Signal Processing"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+          </div>
+        </div>
+      </article>
+      <!-- END GENERATED PROJECTS: other -->
+    </div>
+  </section>
 
-  <div id="filters" class="button-group">
-    <button class="btn is-checked" data-filter="*">All Projects</button>
-    <button class="btn" data-filter=".fullstack">Full-Stack</button>
-    <button class="btn" data-filter=".static">Static Web</button>
-    <button class="btn" data-filter=".work">Work</button>
-    <button class="btn" data-filter=".app">Mobile App</button>
-    <button class="btn" data-filter=".hardware">Hardware</button>
-    <button class="btn" data-filter=".course">Coursework</button>
+  <div class="project-navigation">
+    <a href="/#projects"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Home</a>
   </div>
-
-  <div class="box-container">
-  </div>
-
-  <div class="backbtn">
-    <a href="/#projects" class="btn">
-        <i class="fas fa-arrow-left"></i>
-        <span>Back to Home</span>
-  </a>
-  </div>
-
-</section>
-<!-- projects -->
-
-<!-- scroll top btn -->
-<a href="#projects" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
+</main>
 
 <!-- footer starts -->
 <div id="footer"></div>
@@ -62,18 +218,6 @@
 <!-- jquery cdn -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<!-- vanilla tilt.js links -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- scroll reveal anim -->
-<script src="https://unpkg.com/scrollreveal"></script>
-
-<!-- isotope filter plugin cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="/src/components/projects/script.js"></script>
-x
+<script src="/src/components/projects/project.js"></script>
 </body>
 </html>

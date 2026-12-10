@@ -1,10 +1,17 @@
 /* resume page stylesheet */
 
-section.resume {
-    padding: 0;
-}
-section.resume .dummy-padding {
+.resume {
     padding-top: 6.5rem;
+}
+
+.resume-intro {
+    padding: 1rem 9% 1.5rem;
+}
+
+@media (max-width: 450px) {
+    .resume-intro {
+        padding-inline: 2rem;
+    }
 }
 .content {
     width: 100%;

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mobile checkout, React Native performance, and a cross-channel signup reward at Local Kitchens.">
+    <link rel="stylesheet" href="/src/html.css">
+    <link rel="stylesheet" href="/src/components/header/header.css">
+    <link rel="stylesheet" href="/src/components/footer/footer.css">
+    <link rel="stylesheet" href="/src/components/projects/project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="/assets/favicon.png">
+    <title>Improving mobile ordering at Local Kitchens | Alex Thomas</title>
+</head>
+<body>
+    <div id="header"></div>
+
+    <main>
+        <section class="project project-summary" aria-labelledby="project-title">
+            <nav class="page-parent-nav" aria-label="Parent page">
+              <a class="page-parent-link" href="/src/components/projects/"><span aria-hidden="true">‹</span> All projects</a>
+            </nav>
+            <div class="heading">
+                <h1 id="project-title">Improving mobile ordering</h1>
+                <p>Local Kitchens · July–December 2024</p>
+            </div>
+            <div class="content">
+                <p>As a senior full-stack software engineer at Local Kitchens, I led two initiatives across the guest ordering experience. The mobile rebrand simplified checkout and improved app performance on Android and iOS. A separate signup reward gave guests who had ordered at a kiosk a reason to place their first order on the web or in the app.</p>
+
+                <h2>Simplifying checkout across Android and iOS</h2>
+                <p>I worked with our designer to simplify the bag and checkout, down to details like keyboard dismissal and modal behavior. Several screens had their own versions of the same components. I consolidated the shared behavior in React Native so the next checkout change could be made in one place. The team fixed <strong>50</strong> bugs affecting guest ordering during the initiative.</p>
+
+                <p>I profiled the flows guests used to place an order, tracing repeated renders, memory leaks, and overheating. Testing on physical Android devices surfaced issues that were easy to miss in the simulator. The performance changes reduced compute time by <strong>20%</strong>.</p>
+
+                <h2>Bringing kiosk guests into digital ordering</h2>
+                <p>The signup reward needed to work for new guests and existing kiosk guests who had yet to place a digital order. I led the changes to loyalty eligibility and coordinated the rollout across the app, website, kiosk, in-store status boards, receipts, and text messages. Each channel had a role in getting the offer in front of guests and explaining how to claim it.</p>
+
+                <p>After launch, monthly first-time digital guests across web and mobile rose by about <strong>28%</strong>.</p>
+
+                <p><a href="https://apps.apple.com/us/app/local-kitchens/id1592013238">View Local Kitchens on the App Store</a> · <a href="https://localkitchens.com/">Web ordering site</a></p>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/src/components/projects/project.js"></script>
+</body>
+</html>
